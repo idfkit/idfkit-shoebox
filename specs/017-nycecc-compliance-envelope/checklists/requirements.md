@@ -31,6 +31,7 @@
 
 ## Notes
 
-- Two [NEEDS CLARIFICATION] markers are open: FR-010 (when the compliant bands are shown) and FR-015 (which compliance route defines the design envelope). FR-015 decides scope: answer (C) adds a reference-building simulation path.
+- 2026-12-18 revision: the compliance route is settled as prescriptive limits plus the envelope trade-off; the whole-building performance route and the ASHRAE 90.1 alternative are out of scope (single zone, ideal loads). The survey's compliant region is computed from the code's rules, not from simulated readings.
+- One [NEEDS CLARIFICATION] marker is open: FR-016 (whether the compliant bands are shown only after applying the NYCECC, or always).
 - The spec names existing sheet concepts (register, survey, face, link) because they are the product's own vocabulary, not implementation choices.
 - Items marked incomplete require spec updates before `/speckit-clarify` or `/speckit-plan`.
