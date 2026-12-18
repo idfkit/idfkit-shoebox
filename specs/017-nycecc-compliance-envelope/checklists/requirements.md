@@ -13,7 +13,7 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain
+- [x] No [NEEDS CLARIFICATION] markers remain
 - [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic (no implementation details)
@@ -32,6 +32,7 @@
 ## Notes
 
 - 2026-12-18 revision: the compliance route is settled as prescriptive limits plus the envelope trade-off; the whole-building performance route and the ASHRAE 90.1 alternative are out of scope (single zone, ideal loads). The survey's compliant region is computed from the code's rules, not from simulated readings.
-- One [NEEDS CLARIFICATION] marker is open: FR-016 (whether the compliant bands are shown only after applying the NYCECC, or always).
+- FR-016 resolved 2026-12-18: bands are shown only after applying the NYCECC, until another entry is applied or it is withdrawn. No [NEEDS CLARIFICATION] markers remain.
+- For planning: the register today remembers no applied standard (conformance is re-read from the desk). FR-016 adds a display-only choice that the link carries, so the plan must place it in the link codec without letting it reach the solve key or a verdict.
 - The spec names existing sheet concepts (register, survey, face, link) because they are the product's own vocabulary, not implementation choices.
-- Items marked incomplete require spec updates before `/speckit-clarify` or `/speckit-plan`.
+- All items pass; the spec is ready for `/speckit-plan`.

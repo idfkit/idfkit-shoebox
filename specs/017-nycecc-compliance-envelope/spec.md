@@ -28,6 +28,7 @@ The sheet's governing rule holds throughout. Every band edge is the code's publi
 
 - Q: Would this work for a single-zone model? → A: For the prescriptive and envelope trade-off routes, yes. Both are judged on components and areas, not on zoning or simulated energy. The whole-building performance route is not, because it needs real HVAC systems, code-prescribed zoning, service hot water and an unmet-hours limit; it is out of scope.
 - Q: Which compliance route defines "inside compliance"? → A: The prescriptive limits plus the code's envelope trade-off. A component may pass its own prescriptive figure when the envelope as a whole still matches the code-minimum reference envelope.
+- Q: When are the compliant bands shown on the sliders? → A: Only after the reader applies the NYCECC, until another entry is applied or the NYCECC is withdrawn.
 - Q: Does the survey find the compliant region from simulated readings? → A: No. The region comes from the code's rules (a rectangle for fixed limits, a curve for the trade-off) and is drawn over whatever reading the survey is cut against.
 
 ## User Scenarios & Testing *(mandatory)*
@@ -142,8 +143,8 @@ A designer must not read a passing verdict on a shoebox as a code approval. Besi
 
 **The compliant band**
 
-- **FR-015**: Each control the entry governs MUST show on its own face the stretch of its travel that keeps the desk compliant with every other control where it stands. The face carries two edges: the control's prescriptive figure, and its trade-off limit. Each edge is lettered with its figure and its basis, and neither may be readable only on hover.
-- **FR-016**: The compliant band MUST be drawn [NEEDS CLARIFICATION: Should the bands be shown only after the reader applies the NYCECC (and disappear if they apply a different entry), or permanently on every governed face as a reference, whatever entry is applied?].
+- **FR-015**: Each control the entry governs MUST show on its own face the stretch of its travel that keeps the desk compliant with every other control where it stands. The face carries two edges: the control's prescriptive figure, and its trade-off limit. Each edge is lettered with its figure and its basis, and neither may be readable only on hover. When the bands are drawn is governed by FR-016.
+- **FR-016**: The compliant bands MUST be drawn from the moment the reader applies the NYCECC until they apply another register entry or withdraw it, and at no other time. Which entry is showing its bands is a display choice: it reaches no model object and no solve, the link carries it so a shared desk opens with the same bands, and it is never evidence of compliance. The verdict is still re-read from the desk on every change, so a desk showing the bands can be reported as not compliant.
 - **FR-017**: A control's trade-off limit MUST follow the rest of the desk. Moving any other governed control moves it, and no simulation is needed to redraw it.
 - **FR-018**: The register MUST distinguish binding clauses and totals (at the edge, or within one step of it) from those with slack, in view, without opening a fold.
 - **FR-019**: Where a clause's limit depends on another control's setting, the band drawn and the judgment made MUST follow the setting the desk currently has.
